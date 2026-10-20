@@ -1,0 +1,20 @@
+[package]
+name = "bytes"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[lib]
+name = "bytes"
+path = "src/lib.rs"
+doctest = false
+
+[dependencies]
+ddd.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_test.workspace = true
