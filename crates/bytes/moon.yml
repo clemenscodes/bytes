@@ -4,16 +4,4 @@ id: 'bytes'
 language: 'rust'
 stack: 'systems'
 layer: 'library'
-tags:
-  - 'context'
-  - 'crate'
-  - 'shared'
-
-dependsOn:
-  - 'stack_domain_driven_design_core'
-
-workspace:
-  inheritedTasks:
-    exclude:
-      - 'cargo/run/debug'
-      - 'cargo/run/release'
+tags: ['crate', 'bytes', 'domain']

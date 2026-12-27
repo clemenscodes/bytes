@@ -1,0 +1,3 @@
+[languages]
+serde = ["Str", "Unexpected", "collect_str", "invalid_length", "invalid_value"]
+serde_test = ["Seq", "SeqEnd", "Token", "assert_de_tokens_error", "assert_tokens"]

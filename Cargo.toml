@@ -2,22 +2,28 @@
 resolver = "3"
 members = [
   "crates/bytes",
-  "crates/stack/domain_driven_design/adapter/repository/memory",
-  "crates/stack/domain_driven_design/core",
+  "gates",
 ]
 
 [workspace.package]
-version = "0.1.0"
+version = "0.0.3"
 edition = "2024"
 publish = false
+license = "MIT"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
 
+[workspace.lints.clippy]
+
+[workspace.metadata.crane]
+name = "bytes"
+
 [workspace.dependencies]
-serde = { version = "1.0.229", features = ["derive"] }
-serde_test = "1.0.177"
-stack_domain_driven_design_adapter_repository_memory = { path = "crates/stack/domain_driven_design/adapter/repository/memory" }
-stack_domain_driven_design_core = { path = "crates/stack/domain_driven_design/core" }
-tokio = { version = "1.54.1", default-features = false, features = ["rt", "sync"] }
-wasm-bindgen-futures = "0.4.80"
+domain_driven_design_core = { git = "https://github.com/clemenscodes/ddd" }
+rust_harness_gates = { git = "https://github.com/clemenscodes/rust-harness-gates" }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_test = "=1.0.177"
+
+[profile.release]
+codegen-units = 1

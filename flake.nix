@@ -1,5 +1,5 @@
 {
-  description = "bytes";
+  description = "Bytes";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";

@@ -3,17 +3,17 @@ name = "bytes"
 version.workspace = true
 edition.workspace = true
 publish.workspace = true
+license.workspace = true
+description = "The bytes every format is made of, and the values they fold into."
 
 [lints]
 workspace = true
 
 [lib]
-name = "bytes"
 path = "src/lib.rs"
-doctest = false
 
 [dependencies]
-stack_domain_driven_design_core.workspace = true
+domain_driven_design_core.workspace = true
 serde.workspace = true
 
 [dev-dependencies]

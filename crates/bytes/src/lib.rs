@@ -1,9 +1,9 @@
-mod core;
+mod domain;
 
-pub use core::Bytes;
-pub use core::Integer;
-pub use core::Pointer;
-pub use core::Unknown;
-pub use core::blob;
-pub use core::byte;
-pub use core::bytes;
+pub use domain::Bytes;
+pub use domain::Integer;
+pub use domain::Pointer;
+pub use domain::Unknown;
+pub use domain::blob;
+pub use domain::byte;
+pub use domain::bytes;

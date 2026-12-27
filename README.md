@@ -1,52 +1,28 @@
 # bytes
 
-The repository of the crate `bytes`, being what every format is made of, and the gates
-that keep it honest. What the crate is, is in [`crates/bytes`](./crates/bytes/README.md)
-and its book.
+The bytes every format is made of, as types of Rust: a byte, exactly as many bytes as a format
+states, a blob as long as its file, and the integers and pointers they fold into. Every format that
+is read or written on top of them names what its bytes mean in types of its own.
 
-## Working
+What the crate is, is in [`crates/bytes`](./crates/bytes/README.md) and its book.
 
-Everything runs from the development shell, and every action goes through moon.
+## Using it
+
+```toml
+[workspace.dependencies]
+bytes = { git = "https://github.com/clemenscodes/bytes", tag = "v0.0.3" }
+```
+
+Two crates that exchange a value of `bytes` name the same tag, because the same type of two tags is
+two types.
+
+## Working on it
 
 ```
 nix develop
-moon run :ci
+cargo nextest run --profile debug
+moon ci --downstream deep --include-relations
 ```
 
-`moon run :ci` runs the checks of the crate and every gate. Each check of the flake is a
-task of its own, so a change reruns only what it really touches. A task is named for the
-tool it runs, so `cargo/check`, `cargo/clippy`, `cargo/nextest/debug`, `cargo/doc`,
-`nix/build` and `nix/build/coverage`.
-
-Tests run under nextest and never under `cargo test`. There are two profiles in
-`.config/nextest.toml` and a task for each. `cargo/nextest/debug` stops at the first
-failure and prints it at once, which is the loop to run while working.
-`cargo/nextest/release` runs every test whatever fails and repeats each failure at the
-end, which is what `ci` and the crate gate of the flake run.
-
-```
-moon run bytes:cargo/nextest/debug
-moon run bytes:cargo/clippy
-moon run bytes:mdbook/serve
-```
-
-## The gates
-
-Every rule of this repository is a gate of the flake that refuses the tree, and
-`docs/OUTPUTS.md` names every one of them.
-
-```
-nix flake check                                     every gate
-nix build --no-link .#checks.x86_64-linux.word      one of them
-moon run workspace:nix/build/word                   the same through moon
-```
-
-## Where things are
-
-```
-crates    the crate
-docs      the outputs of the flake
-nix       the flake, one directory per output
-.moon     the task definitions every project inherits
-.config   what a tool reads, being the nextest profiles
-```
+The last command is the gate of the tree. `CLAUDE.md` and the files directly in `docs` state the
+rules: `STYLE.md`, `ARCHITECTURE.md`, `GATES.md`, `TOOLCHAIN.md`, `OUTPUTS.md` and `ROADMAP.md`.
