@@ -1,5 +1,6 @@
-use ddd::{DomainLayer, Layered, ValueObject};
 use serde::{Deserialize, Serialize};
+use stack_domain_driven_design_core::layer::{DomainLayer, Layer};
+use stack_domain_driven_design_core::value_object::ValueObject;
 use std::array;
 use std::fmt;
 use std::ops::{
@@ -16,7 +17,7 @@ pub struct Byte {
     byte: u8,
 }
 
-impl Layered for Byte {
+impl Layer for Byte {
     type Layer = DomainLayer;
 }
 

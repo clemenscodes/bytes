@@ -4,9 +4,10 @@ pub mod error;
 
 use crate::core::bytes::blob::Blob;
 use crate::core::bytes::byte::Byte;
-use ddd::{DomainLayer, Layered, ValueObject};
 use serde::de;
 use serde::{Deserialize, Deserializer, Serialize, Serializer};
+use stack_domain_driven_design_core::layer::{DomainLayer, Layer};
+use stack_domain_driven_design_core::value_object::ValueObject;
 use std::array;
 use std::fmt;
 use std::ops::{
@@ -22,7 +23,7 @@ pub struct Bytes<const LENGTH: usize> {
     bytes: [Byte; LENGTH],
 }
 
-impl<const LENGTH: usize> Layered for Bytes<LENGTH> {
+impl<const LENGTH: usize> Layer for Bytes<LENGTH> {
     type Layer = DomainLayer;
 }
 

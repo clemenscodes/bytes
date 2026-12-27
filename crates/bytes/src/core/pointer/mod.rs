@@ -2,8 +2,9 @@ use crate::core::bytes::Bytes;
 use crate::core::bytes::Error;
 use crate::core::bytes::blob::Blob;
 use crate::core::integer::Integer;
-use ddd::{DomainLayer, Layered, ValueObject};
 use serde::{Deserialize, Serialize};
+use stack_domain_driven_design_core::layer::{DomainLayer, Layer};
+use stack_domain_driven_design_core::value_object::ValueObject;
 use std::fmt;
 
 #[derive(Clone, Debug, PartialEq, Eq, Hash, PartialOrd, Ord, Copy, Serialize, Deserialize)]
@@ -12,7 +13,7 @@ pub struct Pointer<const LENGTH: usize = 8> {
     address: Integer<LENGTH>,
 }
 
-impl<const LENGTH: usize> Layered for Pointer<LENGTH> {
+impl<const LENGTH: usize> Layer for Pointer<LENGTH> {
     type Layer = DomainLayer;
 }
 

@@ -1,8 +1,9 @@
 use crate::core::bytes::Bytes;
 use crate::core::bytes::Error;
 use crate::core::bytes::blob::Blob;
-use ddd::{DomainLayer, Layered, ValueObject};
 use serde::{Deserialize, Serialize};
+use stack_domain_driven_design_core::layer::{DomainLayer, Layer};
+use stack_domain_driven_design_core::value_object::ValueObject;
 use std::fmt;
 
 #[derive(
@@ -13,7 +14,7 @@ pub struct Unknown<const LENGTH: usize> {
     bytes: Bytes<LENGTH>,
 }
 
-impl<const LENGTH: usize> Layered for Unknown<LENGTH> {
+impl<const LENGTH: usize> Layer for Unknown<LENGTH> {
     type Layer = DomainLayer;
 }
 

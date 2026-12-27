@@ -13,7 +13,7 @@ path = "src/lib.rs"
 doctest = false
 
 [dependencies]
-ddd.workspace = true
+stack_domain_driven_design_core.workspace = true
 serde.workspace = true
 
 [dev-dependencies]

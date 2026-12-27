@@ -2,8 +2,9 @@ use crate::core::bytes::Bytes;
 use crate::core::bytes::Error;
 use crate::core::bytes::blob::Blob;
 use crate::core::bytes::byte::Byte;
-use ddd::{DomainLayer, Layered, ValueObject};
 use serde::{Deserialize, Deserializer, Serialize};
+use stack_domain_driven_design_core::layer::{DomainLayer, Layer};
+use stack_domain_driven_design_core::value_object::ValueObject;
 use std::fmt;
 use std::ops::{
     BitAnd, BitAndAssign, BitOr, BitOrAssign, BitXor, BitXorAssign, Not, Shl, ShlAssign, Shr,
@@ -16,7 +17,7 @@ pub struct Integer<const LENGTH: usize> {
     bytes: Bytes<LENGTH>,
 }
 
-impl<const LENGTH: usize> Layered for Integer<LENGTH> {
+impl<const LENGTH: usize> Layer for Integer<LENGTH> {
     type Layer = DomainLayer;
 }
 

@@ -2,8 +2,9 @@ pub mod error;
 
 use crate::core::bytes::Bytes;
 use crate::core::bytes::byte::Byte;
-use ddd::{DomainLayer, Layered, ValueObject};
 use serde::{Deserialize, Serialize};
+use stack_domain_driven_design_core::layer::{DomainLayer, Layer};
+use stack_domain_driven_design_core::value_object::ValueObject;
 use std::fmt;
 use std::slice;
 use std::vec;
@@ -16,7 +17,7 @@ pub struct Blob {
     bytes: Vec<Byte>,
 }
 
-impl Layered for Blob {
+impl Layer for Blob {
     type Layer = DomainLayer;
 }
 
