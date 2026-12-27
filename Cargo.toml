@@ -2,7 +2,6 @@
 resolver = "3"
 members = [
   "crates/bytes",
-  "gates",
 ]
 
 [workspace.package]
@@ -21,7 +20,6 @@ name = "bytes"
 
 [workspace.dependencies]
 domain_driven_design_core = { git = "https://github.com/clemenscodes/ddd" }
-rust_harness_gates = { git = "https://github.com/clemenscodes/rust-harness-gates" }
 serde = { version = "=1.0.230", features = ["derive"] }
 serde_test = "=1.0.177"
 
