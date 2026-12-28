@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "bytes"
-version = "0.0.4"
+version = "0.0.5"
 dependencies = [
  "domain_driven_design_application",
  "serde",
