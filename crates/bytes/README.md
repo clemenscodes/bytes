@@ -2,7 +2,7 @@
 
 What every format is made of. The crate knows bytes and no format, so every format can build on it.
 It belongs to the layer of the domain, which its private module `domain` states, has the tags `bytes`
-and `domain`, and declares no port. Every type is a `ValueObject` of `domain_driven_design_core`.
+and `domain`, and declares no port. Every type is a `ValueObject` of `domain_driven_design_application`.
 
 ```
 Byte              one byte

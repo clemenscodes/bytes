@@ -14,7 +14,7 @@ is finished when no format reads a byte, a count of bytes or an integer through 
 - An integer of any length is a type, and it crosses into a number of Rust only where no value is lost.
 - Every type reads as hexadecimal text and crosses serde.
 - The library knows no format: no alignment, no base an offset is counted from, no meaning of a byte.
-- The library has no unsafe code and depends on nothing but serde and `domain_driven_design_core`.
+- The library has no unsafe code and depends on nothing but serde and `domain_driven_design_application`.
 
 ## Approach
 

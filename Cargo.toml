@@ -5,7 +5,7 @@ members = [
 ]
 
 [workspace.package]
-version = "0.0.3"
+version = "0.0.4"
 edition = "2024"
 publish = false
 license = "MIT"
@@ -19,7 +19,7 @@ unsafe_code = "forbid"
 name = "bytes"
 
 [workspace.dependencies]
-domain_driven_design_core = { git = "https://github.com/clemenscodes/ddd" }
+domain_driven_design_application = { git = "https://github.com/clemenscodes/ddd" }
 serde = { version = "=1.0.230", features = ["derive"] }
 serde_test = "=1.0.177"
 

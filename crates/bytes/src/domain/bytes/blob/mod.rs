@@ -3,8 +3,8 @@ mod error;
 
 use crate::domain::bytes::Bytes;
 use crate::domain::bytes::byte::Byte;
-use domain_driven_design_core::layer::{DomainLayer, Layer};
-use domain_driven_design_core::value_object::ValueObject;
+use domain_driven_design_application::layer::{DomainLayer, Layer};
+use domain_driven_design_application::value_object::ValueObject;
 use serde::{Deserialize, Serialize};
 use std::fmt;
 use std::slice;

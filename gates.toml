@@ -1,3 +1,25 @@
 [languages]
-serde = ["Str", "Unexpected", "collect_str", "invalid_length", "invalid_value"]
-serde_test = ["Seq", "SeqEnd", "Token", "assert_de_tokens_error", "assert_tokens"]
+rust = [
+  "all", "and_then", "array", "as_slice", "as_str", "assert", "assert_eq", "BitAnd", "bitand",
+  "bitand_assign", "BitAndAssign", "BitOr", "bitor", "bitor_assign", "BitOrAssign", "BitXor",
+  "bitxor", "bitxor_assign", "BitXorAssign", "cfg", "char", "chars", "checked_add",
+  "checked_sub", "Clone", "clone", "collect", "copied", "Copy", "copy_from_slice", "Debug",
+  "Default", "default", "derive", "Display", "enumerate", "Eq", "Err", "Extend", "extend",
+  "filter", "first", "fmt", "format", "From", "from", "from_be_bytes", "from_fn", "from_iter",
+  "from_str_radix", "FromIterator", "get", "get_mut", "Hash", "Into", "into", "into_iter",
+  "IntoIter", "IntoIterator", "is_ascii", "is_empty", "Item", "Iter", "iter", "iter_mut", "len",
+  "map", "MAX", "MIN", "new", "None", "Not", "not", "Ok", "ok_or", "ops", "Option", "Ord",
+  "PartialEq", "PartialOrd", "push", "repeat", "repr", "Result", "result", "Self", "set", "Shl",
+  "shl", "shl_assign", "ShlAssign", "Shr", "shr", "shr_assign", "ShrAssign", "size_of", "slice",
+  "Some", "std", "String", "take_while", "test", "to_be_bytes", "to_string", "to_vec",
+  "truncate", "try_from", "TryFrom", "u16", "u32", "u64", "u8", "unwrap", "unwrap_err",
+  "unwrap_or_default", "usize", "Vec", "vec", "with_capacity", "write",
+]
+serde = [
+  "collect_str", "de", "Deserialize", "deserialize", "invalid_length", "invalid_value", "serde",
+  "Serialize", "serialize", "Str", "transparent", "Unexpected",
+]
+serde_test = [
+  "assert_de_tokens_error", "assert_tokens", "Seq", "SeqEnd", "serde_test", "Token", "U8",
+]
+std = ["nth"]

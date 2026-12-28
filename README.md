@@ -10,7 +10,7 @@ What the crate is, is in [`crates/bytes`](./crates/bytes/README.md) and its book
 
 ```toml
 [workspace.dependencies]
-bytes = { git = "https://github.com/clemenscodes/bytes", tag = "v0.0.3" }
+bytes = { git = "https://github.com/clemenscodes/bytes", tag = "v0.0.4" }
 ```
 
 Two crates that exchange a value of `bytes` name the same tag, because the same type of two tags is
